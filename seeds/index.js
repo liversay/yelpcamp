@@ -18,7 +18,7 @@ const seedDB = async () => {
         const random1000 = Math.floor(Math.random() * 1000);
         const price = Math.floor(Math.random() * 20) + 10;
         const camp = new Campground({
-            author: '6553992630884a4427759fef',
+            author: '68cca2ad8e9360a9c0308947',
             location: `${cities[random1000].city}, ${cities[random1000].state}`,
             title: `${sample(descriptors)} ${sample(places)}`,
             description: 'Lorem ipsum, dolor sit amet consectetur adipisicing elit. Maiores unde velit placeat, veniam voluptatibus ex omnis vero repellat, sed corrupti voluptas assumenda quis a, quia nihil beatae aliquam enim recusandae.',
@@ -33,7 +33,7 @@ const seedDB = async () => {
             images: [
                 {
                     url: 'https://res.cloudinary.com/dfqkfx44c/image/upload/v1701547167/YelpCamp/b4ee5azaq6lcos2lanap.png',
-                    filename: 'YelpCamp/b4ee5azaq6lcos2lanap',
+                    filename: 'YelpCamp/b4ee5azaq6lcos2lanap', 
                 },
                 {
                     url: 'https://res.cloudinary.com/dfqkfx44c/image/upload/v1701547171/YelpCamp/yzpfim94l1qnezzan6ai.png',
